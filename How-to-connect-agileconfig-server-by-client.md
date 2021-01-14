@@ -1,0 +1,1 @@
+how to connect agileconfig server by client
