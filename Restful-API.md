@@ -80,6 +80,13 @@ agileconfig支持json restful api来维护配置 。
 | status code | 200 |    
 | request body | model |    
 | response content | 空 |   
+#### 删除应用
+| 参数名 | 值 |   
+| ---- | ---- |   
+| url | /api/app/{id} |   
+| method | DELETE |   
+| status code | 204 |     
+| response content | 空 |  
 ### 配置
 配置的basic认证用户名使用appId密码使用secret
 #### model
