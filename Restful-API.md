@@ -127,7 +127,7 @@ agileconfig支持json restful api来维护配置 。
 #### 修改配置
 | 参数名 | 值 |   
 | ---- | ---- |   
-| url | /api/config |   
+| url | /api/config/{id} |   
 | method | PUT |   
 | status code | 200 |    
 | request body | model |   
