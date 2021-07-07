@@ -2,10 +2,8 @@
 agileconfig支持json restful api来维护配置 。   
 本API入参跟出参为json格式，所以请求的时候需设置Content-Type头部为application/json 。    
 使用basic简单认证，设置Authorization头部为Basic base64(userName:password) 。    
-当操作节点、应用api的时候basic认证的userName固定设置为admin，password为当前密码 。    
-当操作配置api的时候basic认证的userName为应用的appid，password为应用的秘钥 。
 ### 节点
-因为本系统登录的时候没有用户名所以basic认证的时候用户名固定使用admin密码为当前设置的密码
+对节点进行操作
 #### model
 ```
     {
@@ -38,7 +36,7 @@ agileconfig支持json restful api来维护配置 。
 | status code | 204 |    
 | response content | 空 |    
 ### 应用
-因为本系统登录的时候没有用户名所以basic认证的时候用户名固定使用admin密码为当前设置的密码
+对应用进行操作
 #### model
 ```
    {
@@ -88,7 +86,7 @@ agileconfig支持json restful api来维护配置 。
 | status code | 204 |     
 | response content | 空 |  
 ### 配置
-配置的basic认证用户名使用appId密码使用secret
+对配置进行操作
 #### model
 ```
     {
