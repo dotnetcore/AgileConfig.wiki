@@ -100,10 +100,10 @@ agileconfig支持json restful api来维护配置 。
         "status": 1 // 0=删除 1=正常
     }
 ```
-#### 获取所有app的配置
+#### 获取某个app的配置
 | 参数名 | 值 |   
 | ---- | ---- |   
-| url | /api/config |   
+| url | /api/config?appId={appid} |   
 | method | GET |   
 | status code | 200 |    
 | response content | [model] |   
