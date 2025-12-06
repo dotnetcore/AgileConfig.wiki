@@ -1,0 +1,1 @@
+[RBAC permission control](https://blog.xbaby.xyz/posts/AgileConfig-1.11.0-%E5%9F%BA%E4%BA%8E%E8%A7%92%E8%89%B2%E7%9A%84%E6%9D%83%E9%99%90%E7%AE%A1%E7%90%86/)
